@@ -1,0 +1,11 @@
+import java.util.Scanner;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	    int bytes=sc.nextInt();
+	    int bit=8*bytes;
+	    
+		System.out.println(bit);
+	}
+}

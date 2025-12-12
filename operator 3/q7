@@ -1,0 +1,14 @@
+import java.util.Scanner;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	   int candies=sc.nextInt();
+	   int student=sc.nextInt();
+	   int eachstudent=candies/student;
+	   int remaining=candies%student;
+	    
+		System.out.println(eachstudent);
+		System.out.println(remaining);;
+	}
+}

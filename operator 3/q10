@@ -1,0 +1,13 @@
+import java.util.Scanner;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	   double Basic=sc.nextInt();
+	   double HRA=sc.nextInt();
+	   double Allowance=sc.nextInt();
+	   double totalSalary=( Basic + HRA + Allowance);
+	    
+		System.out.println(totalSalary);
+	}
+}
